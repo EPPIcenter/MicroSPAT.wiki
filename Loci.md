@@ -1,4 +1,3 @@
-## Loci
 Loci represent discrete microsatellite regions in DNA, detected by amplifying specific fluorophore tagged primers. In MicroSPAT, they are the settings that determine the base size range to look for alleles, the color they are tagged with, and the expected nucleotide repeat unit. 
 
 ### Adding New Loci
