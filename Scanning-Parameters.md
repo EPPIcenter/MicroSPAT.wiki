@@ -1,4 +1,3 @@
-### Scanning Parameters
 Scanning Parameters control the initial identification and coarse filtering of peaks. This is the most time intensive step, so these settings should not be changed if it can be avoided.
 
 |Parameter|Description|
