@@ -1,4 +1,3 @@
-### Filtering Parameters
 Filtering Parameters provide more nuanced filtering of peaks. This is fast, allowing for quick iteration on peak identification without having to rescan the signal for peaks.
 
 |Parameter|Description|
