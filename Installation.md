@@ -1,4 +1,3 @@
-## Installation
 The latest release my be found [Here](https://github.com/Greenhouse-Lab/MicroSPAT/releases/latest). MicroSPAT has been developed for Mac and Windows.
 
 ### Windows
