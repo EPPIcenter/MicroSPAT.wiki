@@ -2,7 +2,7 @@
 Ladders are the collection of settings that are used to identify ladder peaks in a well and then map the signal from the time domain to the base size domain, providing the base size of a given peak. MicroSPAT currently provides a cubic spline interpolation method that generates a sizing quality metric which is essentially the weighted sum of squared residuals of the spline approximation.
 
 ### Register New Ladder
-Navigate to the **Ladders** tab on the left side. Populate the fields to the right with relevant information. At a minimum provide a unique label, a comma separated list of the base sizes of expected peaks, and the color of the dye used for this ladder.  **Scanning Parameters** may be manipulated to affect how peaks are initially identified during ladder deterimination.
+Navigate to the **Ladders** tab on the left side. Populate the fields to the right with relevant information. At a minimum provide a unique label, a comma separated list of the base sizes of expected peaks, and the color of the dye used for this ladder.  [**Scanning Parameters**](https://github.com/Greenhouse-Lab/MicroSPAT/wiki/Scanning-Parameters) may be manipulated to affect how peaks are initially identified during ladder determination.
 
 ### Settings
 
