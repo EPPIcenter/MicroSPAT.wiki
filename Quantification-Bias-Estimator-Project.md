@@ -10,3 +10,12 @@ Prior to creating a **Quantification Bias Estimator Project**, controls must be 
 |:------:|:-:|:-:|
 |MIXC-DS1-DC1|V1S;0.5|U659;0.5|
 |...|...|...|
+
+### Quantification Bias Estimator Settings
+After creating a new **Quantification Bias Estimator Project** and assigning **Control** samples, navigate to the **Analysis Settings** tab.  From here, each locus may be individually analyzed to determine the **Quantification Bias Factor** that can be used to correct for amplification bias.
+
+|Parameter|Description|
+|:--------|:----------|
+|Min Peak Height| Minimum peak height for the peak to be included in estimation|
+|Min True Peak Proportion| Minimum proportion an allele must contribute for it to be included in **Quantification Bias Factor** estimation (also excludes anything greater than 1 - min true peak proportion)|
+|Offscale Threshold| Maximum peak height before a run is discarded because the peak height will not be representative of original DNA composition|
