@@ -3,8 +3,11 @@
 ### New Artifact Estimator Project
 To create a new **Artifact Estimator Project**, select the **Artifact Estimators** tab in the left panel.  Fill in the relevant information, including a unique title, the locus set to be analyzed, and a valid **Bin Estimator Project** that will be used to bin peaks.
 
+### Add Samples
+After creating an Artifact Estimator Project, select the samples tab and select from the inactive samples the samples you wish to incorporate into the project. After selecting, presss Add to add them to the project.
+
 ### Artifact Estimator Settings
-After creating a new **Arfitact Estimator Project**, select the project and navigate to the **Loci** tab. From here, each locus may be individually analyzed to create a new **Artifact Estimator Equation Set**. Currently, all data for a given locus available at the time of project creation is used. In the future, the user will have the option of choosing which samples to include in a **Artifact Estimator Project**. During analysis, runs are only used if they are determined to be mono-allelic, that is, there is only one primary peak.
+After creating a new **Arfitact Estimator Project**, select the project and navigate to the **Analysis Settings** tab. From here, each locus may be individually analyzed to create a new **Artifact Estimator Equation Set**. During analysis, runs are only used if they are determined to be mono-allelic, that is, there is only one primary peak.
 
 |Parameter|Description|
 |:--------|:----------|
