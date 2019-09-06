@@ -1,0 +1,1 @@
+Projects are the primary analysis unit in MicroSPAT. They consist of a **Locus Set**, a set of samples to be analyzed, and the scanning, filtering, and project specific parameters for each locus. Multiple projects may reference the same samples, allowing for rapid iteration of analysis using different settings. 
